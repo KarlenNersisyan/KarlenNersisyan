@@ -1,7 +1,7 @@
 <!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e90b6,100:0b1f2a&height=200&section=header&text=Karlen%20Nersisyan&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Senior%20Full%20Stack%20Developer%20%26%20AI%20Product%20Engineer&descSize=20&descAlignY=58&animation=fadeIn" alt="Karlen Nersisyan - Senior Full Stack Developer &amp; AI Product Engineer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e90b6,100:0b1f2a&height=200&section=header&text=Karlen%20Nersisyan&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Senior%20Full%20Stack%20Developer%20%26amp%3B%20AI%20Product%20Engineer&descSize=20&descAlignY=58&animation=fadeIn" alt="Karlen Nersisyan - Senior Full Stack Developer &amp; AI Product Engineer" width="100%" />
 
 <a href="https://github.com/KarlenNersisyan">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=0E90B6&center=true&vCenter=true&width=640&lines=Building+software+since+2020;React+%C2%B7+Next.js+%C2%B7+Vue+%C2%B7+Laravel;Performance%2C+SEO+%26+Accessibility+first;Lighthouse+90%2B+is+the+baseline" alt="Typing animation" />
