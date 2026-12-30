@@ -1,10 +1,10 @@
 <!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e90b6,100:0b1f2a&height=200&section=header&text=Karlen%20Nersisyan&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Senior%20Full%20Stack%20Developer&descSize=20&descAlignY=58&animation=fadeIn" alt="Karlen Nersisyan - Senior Full Stack Developer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e90b6,100:0b1f2a&height=200&section=header&text=Karlen%20Nersisyan&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Senior%20Full%20Stack%20Developer%20%26%20AI%20Product%20Engineer&descSize=20&descAlignY=58&animation=fadeIn" alt="Karlen Nersisyan - Senior Full Stack Developer &amp; AI Product Engineer" width="100%" />
 
 <a href="https://github.com/KarlenNersisyan">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=0E90B6&center=true&vCenter=true&width=640&lines=4%2B+years+shipping+production+web+apps;React+%C2%B7+Next.js+%C2%B7+Vue+%C2%B7+Laravel;Performance%2C+SEO+%26+Accessibility+first;Lighthouse+90%2B+is+the+baseline" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=0E90B6&center=true&vCenter=true&width=640&lines=Building+software+since+2020;React+%C2%B7+Next.js+%C2%B7+Vue+%C2%B7+Laravel;Performance%2C+SEO+%26+Accessibility+first;Lighthouse+90%2B+is+the+baseline" alt="Typing animation" />
 </a>
 
 <br/>
@@ -22,7 +22,7 @@
 
 ## 👨‍💻 About me
 
-Senior full-stack engineer based in **Yerevan, Armenia 🇦🇲** with 4+ years of building production websites and web apps for international brands: fintech, Web3, tourism, branding, real estate, hospitality, and more.
+Senior Full Stack Developer & AI Product Engineer based in **Yerevan, Armenia 🇦🇲**, building software since 2020. I build production websites and web apps for international brands: fintech, Web3, tourism, branding, real estate, hospitality, and more.
 
 - ⚡ I care about **performance**: code-splitting, image optimisation and Core Web Vitals tuning (up to **30% faster** page loads)
 - 🔎 I own **technical SEO** end to end: Search Console, GA4, Tag Manager, structured data
@@ -62,8 +62,8 @@ Senior full-stack engineer based in **Yerevan, Armenia 🇦🇲** with 4+ years 
 | [**backbonebranding.com**](https://backbonebranding.com) | Award-winning branding agency | GSAP storytelling, Next.js SSR |
 | [**polixis.com**](https://polixis.com) | Risk-intelligence platform | Data-rich, multilingual layouts |
 | [**armenia.travel**](https://armenia.travel) | National tourism portal | SEO-optimised, multilingual |
-| [**blinktransfers.com**](https://blinktransfers.com) | Airport transfers & chauffeur booking | Booking flow · [repo](https://github.com/KarlenNersisyan/blinktransfers) |
-| [**holatuktuk.com**](https://holatuktuk.com) | Travel & tours platform | Booking flows, immersive media · [repo](https://github.com/KarlenNersisyan/hola-tuk-tuk) |
+| [**blinktransfers.com**](https://blinktransfers.com) | Airport transfers & chauffeur booking | Booking flow |
+| [**holatuktuk.com**](https://holatuktuk.com) | Travel & tours platform | Booking flows, immersive media |
 | [**murakamicity.com**](https://murakamicity.com) | Sushi delivery platform | Ordering experience |
 
 👉 More production sites: **[karlennersisyan.dev](https://www.karlennersisyan.dev/)**
